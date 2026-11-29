@@ -12,7 +12,7 @@
 @theme {
 	/* The default only: the value in use comes from the font block of
 	   src/lib/config.js, which hooks.server.js writes into every page's head */
-	--default-font-family: 'IBM Plex Sans', 'sans-serif';
+	--default-font-family: 'Figtree', 'sans-serif';
 	--font-weight-bold: 600;
 
 	/* Light theme colors (default) */
