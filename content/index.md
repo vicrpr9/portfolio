@@ -1,34 +1,15 @@
 ---
-title: 'Markdown in. Website out.'
-description: 'microfolio 1.0 "Bauhaus" — a free and open-source static portfolio generator for creatives, by AKER. Folders of Markdown and images in, a complete portfolio site out.'
+title: 'Connecting people, places, and data.'
+description: 'Jessica Pietsch — Content Designer, GLAMR Professional (MInfoMgmt, AALIA CP, ASA AM), Digital Strategist, and Founder of PaxMesh & Grey Rabbit Gallery.'
 ---
 
-**microfolio** is a static portfolio generator for creatives — architects,
-designers, artists, photographers, makers. You keep your work as folders of
-Markdown and images; it builds the site: the grid, the list, the map, the
-lightbox.
+Driven by curiosity and a commitment to digital accessibility, I have cultivated a 15+ year career dedicated to the thoughtful stewardship of digital assets, cultural heritage collections, and public sector platforms across government, non-profit, and corporate environments.
 
-This is **version 1.0, code name _Bauhaus_** — the first stable release, and
-the reason this demo wears primary colours. Every project below belongs to the
-_Bauhaus collection_, thirty-one fictional works generated to show the tool
-doing its job.
+As a proud neurodivergent practitioner (Autistic and ADHD), I bridge rigorous **GLAMR** (Galleries, Libraries, Archives, Museums, and Records) standards with human-centred **Content Design** — translating complex technical architectures into plain language, WCAG-compliant interfaces, and ethical machine-readable systems.
 
-![Quarter-circle composition in the three primaries](images/primaries.jpg)
+## Core Focus Areas
 
-## Four convictions
-
-1. **Your work lives in your files.** Folders, Markdown, images. No database,
-   no export button, nothing to lose.
-2. **Static is enough.** A portfolio is a body of work, not an application.
-   Plain pages load fast and run anywhere.
-3. **Nobody is watched.** No cookies, no trackers, no analytics. Showing your
-   work does not require collecting your visitors'.
-4. **Free and open source.** MIT licensed, forever.
-
-## Start yours
-
-- [microfolio.net](https://microfolio.net) — what it is, in two minutes
-- [Getting started](https://github.com/aker-dev/microfolio/tree/main/doc) —
-  install it and publish your first project
-- [GitHub](https://github.com/aker-dev/microfolio) — the code, the issues, the
-  discussions
+1. **Digital Accessibility & Plain Language:** Designing WCAG 2.1/2.2 compliant content workflows, controlled vocabularies, and ISO 24495-1 plain language systems that lower cognitive friction for human readers and semantic web agents alike.
+2. **Digital Preservation & Archival Stewardship:** Managing the cradle-to-grave lifecycle of cultural and civic collections using open-source platforms (`AtoM`, `Archivematica`, `Omeka Classic`) and international metadata standards (`ISAD-G`, Australian Series System, `Dublin Core`, `METS`).
+3. **Strategic Stakeholder Engagement:** IAP2-accredited consultation, user journey mapping, and multi-platform storytelling across major digital transformations.
+4. **#HiddenGLAMR & Archive Therapy:** Founder of **PaxMesh Publishing** and **Grey Rabbit Gallery** in Footscray — applying archival appraisal and linked open data to personal recovery, neuro-inclusive decluttering, and grassroots community libraries.
