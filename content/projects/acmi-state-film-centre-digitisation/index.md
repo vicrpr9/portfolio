@@ -5,7 +5,7 @@ location: 'Melbourne, Victoria, Australia'
 coordinates: [-37.8176, 144.9689]
 description: 'Designing the digitisation project architecture, metadata procedures, and handling protocols to systematically preserve 2,700 animated publicity stills from Victoria’s historic State Film Centre'
 type: 'museums'
-tags: ['digitisation', 'film-archives', 'acmi', 'collections', 'vernontms', 'moving-image']
+tags: ['digitisation', 'film-archives', 'acmi', 'collections', 'vernon-cms', 'moving-image']
 authors:
   - name: 'Jessica Pietsch'
     role: 'Collections Practicum Archivist'
