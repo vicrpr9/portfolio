@@ -9,10 +9,68 @@
 /* Import custom theme classes */
 @import './lib/theme.css';
 
+/* Brand Victoria (VIC) typeface */
+@font-face {
+	font-family: 'VIC';
+	src: url('./lib/fonts/VIC-Regular.ttf') format('truetype');
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: 'VIC';
+	src: url('./lib/fonts/VIC-Italic.ttf') format('truetype');
+	font-weight: 400;
+	font-style: italic;
+	font-display: swap;
+}
+@font-face {
+	font-family: 'VIC';
+	src: url('./lib/fonts/VIC-Medium.ttf') format('truetype');
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: 'VIC';
+	src: url('./lib/fonts/VIC-MediumItalic.ttf') format('truetype');
+	font-weight: 500;
+	font-style: italic;
+	font-display: swap;
+}
+@font-face {
+	font-family: 'VIC';
+	src: url('./lib/fonts/VIC-SemiBold.ttf') format('truetype');
+	font-weight: 600;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: 'VIC';
+	src: url('./lib/fonts/VIC-SemiBoldItalic.ttf') format('truetype');
+	font-weight: 600;
+	font-style: italic;
+	font-display: swap;
+}
+@font-face {
+	font-family: 'VIC';
+	src: url('./lib/fonts/VIC-Bold.ttf') format('truetype');
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: 'VIC';
+	src: url('./lib/fonts/VIC-BoldItalic.ttf') format('truetype');
+	font-weight: 700;
+	font-style: italic;
+	font-display: swap;
+}
+
 @theme {
 	/* The default only: the value in use comes from the font block of
 	   src/lib/config.js, which hooks.server.js writes into every page's head */
-	--default-font-family: 'IBM Plex Sans', 'sans-serif';
+	--default-font-family: 'VIC', 'VIC Sans', Arial, Helvetica, sans-serif;
 	--font-weight-bold: 600;
 
 	/* Light theme colors (default) */

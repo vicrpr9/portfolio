@@ -34,8 +34,8 @@ export const siteConfig = {
 
 	// --- Typeface --------------------------------------------------------------
 	font: {
-		url: 'https://fonts.bunny.net/css?family=ibm-plex-sans:400,400i,600&display=swap',
-		family: "'IBM Plex Sans', sans-serif"
+		url: '',
+		family: "'VIC', 'VIC Sans', Arial, Helvetica, sans-serif"
 	},
 
 	// --- Lightbox --------------------------------------------------------------
