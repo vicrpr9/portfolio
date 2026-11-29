@@ -1,56 +1,46 @@
 ---
-title: 'About microfolio'
-description: 'Who makes microfolio, what it believes, and how it got to 1.0 "Bauhaus".'
+title: 'About Jessica Pietsch'
+description: 'MInfoMgmt, AALIA (CP), ASA (AM) — Content Designer, Accredited Archivist & Librarian, Digital Strategist, and Founder of PaxMesh.'
 ---
 
-## What this site is
+## Overview
 
-This site is the live demonstration of **microfolio**. Everything on it — the
-cards, the filterable list, the world map, the lightbox reading camera
-metadata out of the images — was built by the generator from a folder of
-Markdown files. The projects are the **Bauhaus collection**: thirty-one
-fictional works of architecture, design and art, written and drawn for the
-occasion, as a nod to the school that gave version 1.0 its code name.
+**Jessica Marie Pietsch** (`MInfoMgmt, AALIA (CP), ASA (AM)`) is a Melbourne-based digital communications and engagement practitioner, accredited archivist, librarian, and recordkeeper. Over the past 15 years, her work has spanned state government digital transformation, international archival fellowships, industry advocacy, and grassroots creative micro-enterprises.
 
-## Made by AKER
+Operating in a state of *"perpetual beta,"* her practice is anchored in the conviction that archival strategy is inseparable from narrative ownership, cultural safety, and digital sovereignty.
 
-microfolio is designed and built by [AKER](https://aker.pro), a French studio
-working where design meets code. It exists because portfolios kept ending up
-in tools that outgrew, outpriced or outlived the people using them — and
-because a body of work deserves better than a subscription.
+> "I believe true innovation is brought about by diversity and inclusion. I advocate for human rights through the open data and knowledge movements, balancing public access with cultural integrity and respect for diverse community needs."
 
-## What it believes
+## Qualifications & Accreditations
 
-> Form follows content. A portfolio site has one job: put the work first and
-> get out of the way.
+- **Master of Information Management (`MInfoMgmt`)** — Curtin University (2017)
+  - *Thesis:* *"Invitation to participate": A qualitative analysis of the information aimed at the digital volunteers of Australia's State Libraries*
+- **Bachelor of Arts (Internet Communications)**, Minor in Web Development & Design — Curtin University (2015)
+- **Advanced Certificate in Engagement** — International Association for Public Participation (IAP2) Australasia (2021)
+- **Certificate IV in Project Management (PMBOK)** — Ascet TAFE (2011)
+- **Certified Professional (`AALIA CP`)** — Australian Library and Information Association
+- **Associate Member (`AM`)** — Australian Society of Archivists (ASA)
+- **Member** — Records and Information Management Professionals Australasia (RIMPA)
 
-- A portfolio should outlive the tools that made it. Plain files do.
-- Simplicity is a feature. One config file, one folder per project.
-- Sobriety is respect — for your visitors' attention, their privacy, and the
-  energy a page burns.
+## Technical & Sector Stack
 
-![Diagonal study in cream, red and yellow](images/workbench.jpg)
+| Domain | Systems & Standards |
+| :--- | :--- |
+| **Libraries & Archives** | AtoM (Access to Memory), Archivematica, Omeka Classic, Mukurtu CMS, Vernon, Tessitura, Koha, ISAD(G), Australian Series System, Dublin Core, METS |
+| **Content & Web Design** | Drupal 8/9 (Single Digital Presence), Craft CMS, Squiz Matrix, WordPress, HTML5/CSS, WCAG 2.1/2.2, ISO 24495-1 Plain Language |
+| **Governance & Records** | SharePoint, TRIM / Content Manager, OpenText eDOCS, PIMS, RISK360, Rules-as-Code, ISO 15489 |
+| **Engagement & Analytics** | MS Dynamics 365, Salesforce, Esri StoryMaps, Engage.Vic, Atlas.ti, Hotjar, Google Analytics |
 
-## From 0.1 to 1.0
+## What Colleagues Say
 
-microfolio started in the summer of 2025 as a small tool in the hands of a
-group of beta testers — creatives who were promised nothing and reported
-everything. Eighteen releases later, their bug reports, confusions and ideas
-have become version 1.0 _Bauhaus_. To all of them: thank you.
+> *"It was a pleasure working with Jessica as we navigated new and complex communications for a diverse range of stakeholders. Very professional and passionate to achieve the best results for the team... It is clear her deep knowledge in digital communications is evident and comes through daily in her work."*
+> — **Christopher Quinn**, Program Manager (Digital Cadastre Modernisation Project, DELWP)
 
-## Contribute
+> *"Jess worked as an online tutor for me delivering a unit that focuses primarily on digital preservation. Jess is an excellent tutor who engages with pedagogical ideas and self-reflection to build excellent learning experiences for students."*
+> — **Dr. Leisa Gibbons**, Academic Supervisor (Curtin University)
 
-The 1.0 is a beginning, not a museum piece.
+## Connect
 
-- Found a bug? [Open an issue](https://github.com/aker-dev/microfolio/issues)
-- Have an idea? [Start a discussion](https://github.com/aker-dev/microfolio/discussions)
-- Want to translate microfolio into your language? Write to
-  **hello@aker.pro**
-
-## Colophon
-
-Built with [SvelteKit](https://kit.svelte.dev) and
-[Tailwind CSS](https://tailwindcss.com). Map by
-[MapLibre GL](https://maplibre.org) on [OpenFreeMap](https://openfreemap.org)
-tiles. Type set in IBM Plex Sans. Image metadata read by ExifReader. Hosted on
-GitHub Pages.
+- **Location:** Footscray / Melbourne, Victoria, Australia (Wurundjeri Woi-wurrung & Bunurong Country)
+- **Email:** [jesspietsch@outlook.com](mailto:jesspietsch@outlook.com)
+- **LinkedIn:** [linkedin.com/in/jesspietsch](https://www.linkedin.com/in/jesspietsch)
