@@ -29,18 +29,17 @@ it.
 ## What reaches other companies
 
 Loading any web page means your device asks a server for files, and a server
-cannot answer without knowing your IP address. The Brand Victoria (`VIC`)
-typeface is self-hosted directly with the site, so no external font provider is
-contacted:
+cannot answer without knowing your IP address. Three are involved here:
 
-| Who          | What for         | When                 |
-| ------------ | ---------------- | -------------------- |
-| GitHub, Inc. | hosting this site | every page           |
-| OpenFreeMap  | the map tiles    | only on the map page |
+| Who          | What for             | When                 |
+| ------------ | -------------------- | -------------------- |
+| GitHub, Inc. | hosting this site    | every page           |
+| Bunny.net    | the Figtree typeface | every page           |
+| OpenFreeMap  | the map tiles        | only on the map page |
 
 We do not control what those companies do with the requests they receive. Their
 own policies apply: [GitHub](https://docs.github.com/site-policy),
-[OpenFreeMap](https://openfreemap.org).
+[Bunny.net](https://bunny.net/privacy), [OpenFreeMap](https://openfreemap.org).
 
 ## What we do not do
 

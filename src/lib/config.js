@@ -34,8 +34,8 @@ export const siteConfig = {
 
 	// --- Typeface --------------------------------------------------------------
 	font: {
-		url: '',
-		family: "'VIC', 'VIC Sans', Arial, Helvetica, sans-serif"
+		url: 'https://fonts.bunny.net/css?family=figtree:400,400i,500,600,700&display=swap',
+		family: "'Figtree', sans-serif"
 	},
 
 	// --- Lightbox --------------------------------------------------------------
