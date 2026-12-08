@@ -5,7 +5,7 @@ export const siteConfig = {
 	author: 'Jessica Pietsch',
 
 	// Where this site is published, in full and without a trailing slash.
-	url: 'https://vicrpr9.github.io/portfolio',
+	url: 'https://portfolio.jessicapietsch.au',
 
 	// Interface language: 'en' or 'fr' (see src/lib/i18n.js to add one)
 	locale: 'en',
